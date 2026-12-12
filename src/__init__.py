@@ -1,0 +1,1 @@
+"""SimplyFI assignment RAG chatbot."""
